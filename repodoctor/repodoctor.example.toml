@@ -1,0 +1,35 @@
+# RepoDoctor Configuration
+# Place this file as `repodoctor.toml` or `.repodoctor.toml` in your repository root.
+
+respect_gitignore = true
+max_file_size_bytes = 10485760          # 10 MiB
+large_file_threshold_bytes = 5242880    # 5 MiB
+max_file_sloc = 800
+max_file_complexity = 60
+threads = 0                             # 0 = automatic CPU core count
+min_severity = "info"                   # info | low | medium | high | critical
+# fail_on = "high"                      # Optional CI failure threshold
+require_spdx_headers = false
+
+exclude_paths = [
+  "vendor/",
+  "dist/",
+  "coverage/",
+]
+
+enabled_analyzers = [
+  "secrets",
+  "dependencies",
+  "licenses",
+  "code",
+  "structure",
+  "duplicates",
+]
+
+secret_allowlist_patterns = [
+  "EXAMPLE_KEY_DO_NOT_USE",
+]
+
+secret_ignore_paths = [
+  "tests/fixtures/",
+]

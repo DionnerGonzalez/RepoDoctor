@@ -1,0 +1,17 @@
+# Cargo build artifacts
+/target/
+**/*.rs.bk
+
+# Generated audit reports
+repodoctor-report.json
+repodoctor-report.html
+audit-report.*
+*.sarif
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
