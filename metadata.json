@@ -1,6 +1,0 @@
-{
-  "name": "RepoDoctor",
-  "description": "Professional repository auditing tool written exclusively in Rust.",
-  "requestFramePermissions": [],
-  "majorCapabilities": []
-}

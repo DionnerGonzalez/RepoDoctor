@@ -1,8 +1,38 @@
-node_modules/
-build/
-dist/
-coverage/
+# Google AI Studio scaffolding, preview, virtual test & Node/Vite/TS files
+/node_modules/
+/src/
+/dist/
+/build/
+/coverage/
+/index.html
+/package.json
+/package-lock.json
+/bun.lock
+/yarn.lock
+/pnpm-lock.yaml
+/tsconfig.json
+/vite.config.ts
+/metadata.json
+/.env*
+/.aistudio/
+/.playwright-cli/
+/server.ts
+/server.js
+
+# Cargo build artifacts & generated audit reports
+/repodoctor/target/
+/target/
+**/*.rs.bk
+repodoctor-report.json
+repodoctor-report.html
+audit-report.*
+*.sarif
+
+# OS, logs & editor files
 .DS_Store
+Thumbs.db
 *.log
-.env*
-!.env.example
+.idea/
+.vscode/
+*.swp
+*.swo
